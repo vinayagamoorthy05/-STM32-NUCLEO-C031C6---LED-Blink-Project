@@ -1,0 +1,21 @@
+# STM32 NUCLEO-C031C6 - LED Blink Project
+
+## Overview
+This is a beginner-friendly STM32 project using the NUCLEO-C031C6 board.  
+
+
+## Components
+- ST-NUCLEO-C031C6
+- LED
+- Resistor (220Ω)
+- Wires
+
+## Circuit
+- LED Anode → PA5
+- LED Cathode → Resistor → GND
+
+
+## Learning Outcomes
+- Understanding GPIO
+- STM32 clock and register configuration
+- Embedded software basics
